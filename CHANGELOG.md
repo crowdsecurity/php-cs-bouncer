@@ -11,13 +11,14 @@ As far as possible, we try to adhere to [Symfony guidelines](https://symfony.com
 
 ---
 
-## [4.4.0](https://github.com/crowdsecurity/php-cs-bouncer/releases/tag/v4.4.0) - 2026-12-08
+## [4.4.0](https://github.com/crowdsecurity/php-cs-bouncer/releases/tag/v4.4.0) - 2026-12-09
 [_Compare with previous release_](https://github.com/crowdsecurity/php-cs-bouncer/compare/v4.3.1...v4.4.0)
 
 
 ### Changed
 
 - Allow Symfony 8 packages
+- Use `crowdsec/remediation-engine` `^4.4.0`, `crowdsec/lapi-client` `^3.8.0` and `crowdsec/common` `^3.1.0` dependencies
 
 ---
 
