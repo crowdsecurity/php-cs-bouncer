@@ -11,6 +11,16 @@ As far as possible, we try to adhere to [Symfony guidelines](https://symfony.com
 
 ---
 
+## [4.4.0](https://github.com/crowdsecurity/php-cs-bouncer/releases/tag/v4.4.0) - 2026-12-08
+[_Compare with previous release_](https://github.com/crowdsecurity/php-cs-bouncer/compare/v4.3.1...v4.4.0)
+
+
+### Changed
+
+- Allow Symfony 8 packages
+
+---
+
 ## [4.3.1](https://github.com/crowdsecurity/php-cs-bouncer/releases/tag/v4.3.1) - 2026-02-16
 [_Compare with previous release_](https://github.com/crowdsecurity/php-cs-bouncer/compare/v4.3.0...v4.3.1)
 
